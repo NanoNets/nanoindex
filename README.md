@@ -13,7 +13,7 @@
   <a href="https://pypi.org/project/nanoindex/"><img src="https://img.shields.io/pypi/pyversions/nanoindex?style=for-the-badge&logo=python&logoColor=white" /></a>
   <a href="https://pepy.tech/project/nanoindex"><img src="https://img.shields.io/pepy/dt/nanoindex?style=for-the-badge&logo=pypi&logoColor=white&label=Downloads" /></a>
   <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-20C997?style=for-the-badge" /></a>
-  <a href="https://coffeehouse.trailhq.com/open?repo=NanoNets/nanoindex"><img src="https://coffeehouse.trailhq.workers.dev/rooms/667a422c97fc8ed73a3f5dcd/badge/1sBbIl3-kp_fZqT4RaaIKc" alt="How many people are in this repo's coffeehouse room right now" /></a>
+  <a href="https://coffeehouse.trailhq.com/open?repo=NanoNets/nanoindex"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcoffeehouse.trailhq.workers.dev%2Frooms%2F667a422c97fc8ed73a3f5dcd%2Fbadge%2F1sBbIl3-kp_fZqT4RaaIKc.json&style=for-the-badge" alt="How many people are in this repo's coffeehouse room right now" /></a>
 </p>
 <p>
   <a href="https://nanonets.com/research/nanonets-ocr-3"><img src="https://img.shields.io/badge/Built%20on-Nanonets%20OCR--3-546FFF?style=for-the-badge" /></a>
